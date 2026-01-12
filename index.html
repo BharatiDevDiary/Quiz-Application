@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Start Screen -->
+      <div id="start-screen" class="screen active">
+        <h1><i class="fas fa-brain"></i> Quiz Challenge</h1>
+        <p>Test your knowledge with this interactive quiz!</p>
+        <ul>
+          <li><i class="fas fa-check-circle"></i> 5 Questions</li>
+          <li><i class="fas fa-check-circle"></i> 10 Points Each</li>
+          <li><i class="fas fa-check-circle"></i> Instant Feedback</li>
+        </ul>
+        <button id="start-btn">Start Quiz</button>
+      </div>
+
+      <!-- Quiz Screen -->
+      <div id="quiz-screen" class="screen">
+        <div class="quiz-header">
+          <div class="score">Score: <span id="score">0</span></div>
+          <div class="progress">
+            Question <span id="current-q">1</span> of
+            <span id="total-q">5</span>
+          </div>
+          <div class="timer">
+            <i class="fas fa-clock"></i> <span id="time-left">30</span>s
+          </div>
+        </div>
+
+        <h2 id="question">Question will appear here</h2>
+
+        <div class="options">
+          <!-- Options will be inserted by JavaScript -->
+        </div>
+
+        <div class="navigation">
+          <button id="next-btn">
+            Next Question <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Result Screen -->
+      <div id="result-screen" class="screen">
+        <h1><i class="fas fa-trophy"></i> Quiz Completed!</h1>
+        <div class="result-card">
+          <h2>Your Score</h2>
+          <div class="score-circle">
+            <span id="final-score">0</span>
+          </div>
+          <p id="result-message">Keep learning!</p>
+        </div>
+        <button id="restart-btn">
+          <i class="fas fa-redo"></i> Restart Quiz
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
